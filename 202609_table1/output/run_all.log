@@ -1,5 +1,5 @@
 NOTE: Library RAW assigned path=~/Desktop/github/jenner/sourcedata/tdf_adam/.
-NOTE: Library DER assigned path=~/Desktop/github/jenner/202609_table1/data/.
+NOTE: Library DER assigned path=~/Desktop/github/jenner/202609_table1/derived/.
 NOTE: PROC DATASETS library=DER
 
 NOTE: 
@@ -7,7 +7,7 @@ NOTE:
 
        Libref             DER
        Engine             V9
-       Physical Name      /home/dockien/Desktop/github/jenner/202609_table1/data/
+       Physical Name      /home/dockien/Desktop/github/jenner/202609_table1/derived/
 
        #    Name                             Member Type
        ----------------------------------------------------
@@ -95,8 +95,8 @@ NOTE: There were 506 observations read from the data set RAW.ADVS.
       WHERE paramcd in ('SYSBP', 'DIABP') and (LOWCASE(atpt)=:'after lying') and (ablfl='Y');
 NOTE: The data set DER.ADVS has 506 observations and 3 variables.
 NOTE: DATA elapsed:
-  wall  0.05 seconds
-  cpu   0.07 seconds
+  wall  0.07 seconds
+  cpu   0.09 seconds
 NOTE: PROC SORT data=DER.ADVS
 
 NOTE: There were 506 observations read from the data set DER.ADVS.
@@ -113,8 +113,8 @@ NOTE: There were 504 observations read from the data set RAW.ADLBC.
       WHERE paramcd in ('AST', 'ALT') and (ablfl='Y');
 NOTE: The data set DER.ADLB has 504 observations and 3 variables.
 NOTE: DATA elapsed:
-  wall  0.11 seconds
-  cpu   0.18 seconds
+  wall  0.13 seconds
+  cpu   0.19 seconds
 NOTE: PROC SORT data=DER.ADLB
 
 NOTE: There were 504 observations read from the data set DER.ADLB.

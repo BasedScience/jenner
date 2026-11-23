@@ -1,82 +1,93 @@
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     1
+                                                   The Jenner System               15:35 Monday, November 23, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                       Data Set Name        RAW.ADSL               Observations          254
+                       Member Type          DATA                   Variables             48
+                       Engine               V9                     Indexes               0
+                       Created              09/21/2026 21:23:46    Observation Length    424
+                       Last Modified        09/21/2026 21:23:46    Deleted Observations  0
+                       Protection                                  Compressed            NO
+                       Data Set Type                               Sorted                NO
+                       Label
+                       Data Representation  SOLARIS_X86_64, LINUX_X86_64, ALPHA_TRU64, LINUX_IA64
+                       Encoding             utf-8  Unicode (UTF-8)
 
 
-PROC CONTENTS
--------------------------------------------------------------------------------
+                                           Engine/Host Dependent Information
 
-Data Set Name: RAW.ADSL
-Observations:  254
-Variables:     48
+               Filename           /home/dockien/Desktop/github/jenner/sourcedata/tdf_adam//adsl.sas7bdat
+               Inode Number       234752172
+               Access Permission  rw-rw-r--
+               Owner Name         dockien
+               File Size (bytes)  196608
 
-Variables (in alphabetical order):
 
-  #  Variable  Type    Len  Format  Label
----  --------  ----  -----  ------  ----------------------------------------
- 16  AGE        Num      8          Age
- 17  AGEGR1    Char      5          Pooled Age Group 1
- 18  AGEGR1N    Num      8          Pooled Age Group 1 (N)
- 19  AGEU      Char      5          Age Units
-  6  ARM       Char     20          Description of Planned Arm
- 14  AVGDD      Num      8          Avg Daily Dose (as planned)
- 33  BMIBL      Num      8          Baseline BMI (kg/m^2)
- 34  BMIBLGR1  Char      6          Pooled Baseline BMI Group 1
- 28  COMP16FL  Char      1          Completers of Week 16 Population Flag
- 29  COMP24FL  Char      1          Completers of Week 24 Population Flag
- 27  COMP8FL   Char      1          Completers of Week 8 Population Flag
- 15  CUMDOSE    Num      8          Cumulative Dose (as planned)
- 46  DCDECOD   Char     27          Standardized Disposition Term
- 47  DCREASCD  Char     18          Reason for Discontinuation
- 30  DISCONFL  Char      1          Did the Subject Discontinue the Study?
- 38  DISONSDT   Num      8  DATE9.  Date of Onset of Disease
- 31  DSRAEFL   Char      1          Discontinued due to AE?
- 32  DTHFL     Char      1          Subject Died?
- 39  DURDIS     Num      8          Duration of Disease (Months)
- 40  DURDSGR1  Char      4          Pooled Disease Duration Group 1
- 37  EDUCLVL    Num      8          Years of Education
- 26  EFFFL     Char      1          Efficacy Population Flag
- 23  ETHNIC    Char     22          Ethnicity
- 35  HEIGHTBL   Num      8          Baseline Height (cm)
- 25  ITTFL     Char      1          Intent-To-Treat Population Flag
- 48  MMSETOT    Num      8          MMSE Total
- 20  RACE      Char     32          Race
- 21  RACEN      Num      8          Race (N)
- 45  RFENDT     Num      8  DATE9.  Date of Discontinuation/Completion
- 43  RFENDTC   Char     20          Subject Reference End Date/Time
- 42  RFSTDTC   Char     20          Subject Reference Start Date/Time
- 24  SAFFL     Char      1          Safety Population Flag
- 22  SEX       Char      1          Sex
-  5  SITEGR1   Char      3          Pooled Site Group 1
-  4  SITEID    Char      3          Study Site Identifier
-  1  STUDYID   Char     12          Study Identifier
-  3  SUBJID    Char      4          Subject Identifier for the Study
-  9  TRT01A    Char     20          Actual Treatment for Period 01
- 10  TRT01AN    Num      8          Actual Treatment for Period 01 (N)
-  7  TRT01P    Char     20          Planned Treatment for Period 01
-  8  TRT01PN    Num      8          Planned Treatment for Period 01 (N)
- 13  TRTDUR     Num      8          Duration of Treatment (days)
- 12  TRTEDT     Num      8  DATE9.  Date of Last Exposure to Treatment
- 11  TRTSDT     Num      8  DATE9.  Date of First Exposure to Treatment
-  2  USUBJID   Char     11          Unique Subject Identifier
- 41  VISIT1DT   Num      8  DATE9.  Date of Visit 1
- 44  VISNUMEN   Num      8          End of Trt Visit (Vis 12 or Early Term.)
- 36  WEIGHTBL   Num      8          Baseline Weight (kg)
+                                      Alphabetic List of Variables and Attributes
 
--------------------------------------------------------------------------------
+                   #    Variable    Type    Len    Format    Label
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     2
+                  16    AGE         Num       8              Age
+                  17    AGEGR1      Char      5              Pooled Age Group 1
+                  18    AGEGR1N     Num       8              Pooled Age Group 1 (N)
+                  19    AGEU        Char      5              Age Units
+                   6    ARM         Char     20              Description of Planned Arm
+                  14    AVGDD       Num       8              Avg Daily Dose (as planned)
+                  33    BMIBL       Num       8              Baseline BMI (kg/m^2)
+                  34    BMIBLGR1    Char      6              Pooled Baseline BMI Group 1
+                  28    COMP16FL    Char      1              Completers of Week 16 Population Flag
+                  29    COMP24FL    Char      1              Completers of Week 24 Population Flag
+                  27    COMP8FL     Char      1              Completers of Week 8 Population Flag
+                  15    CUMDOSE     Num       8              Cumulative Dose (as planned)
+                  46    DCDECOD     Char     27              Standardized Disposition Term
+                  47    DCREASCD    Char     18              Reason for Discontinuation
+                  30    DISCONFL    Char      1              Did the Subject Discontinue the Study?
+                  38    DISONSDT    Num       8    DATE9.    Date of Onset of Disease
+                  31    DSRAEFL     Char      1              Discontinued due to AE?
+                  32    DTHFL       Char      1              Subject Died?
+                  39    DURDIS      Num       8              Duration of Disease (Months)
+                  40    DURDSGR1    Char      4              Pooled Disease Duration Group 1
+                  37    EDUCLVL     Num       8              Years of Education
+                  26    EFFFL       Char      1              Efficacy Population Flag
+                  23    ETHNIC      Char     22              Ethnicity
+                  35    HEIGHTBL    Num       8              Baseline Height (cm)
+                  25    ITTFL       Char      1              Intent-To-Treat Population Flag
+                  48    MMSETOT     Num       8              MMSE Total
+                  20    RACE        Char     32              Race
+                  21    RACEN       Num       8              Race (N)
+                  45    RFENDT      Num       8    DATE9.    Date of Discontinuation/Completion
+                  43    RFENDTC     Char     20              Subject Reference End Date/Time
+                  42    RFSTDTC     Char     20              Subject Reference Start Date/Time
+                  24    SAFFL       Char      1              Safety Population Flag
+                  22    SEX         Char      1              Sex
+                   5    SITEGR1     Char      3              Pooled Site Group 1
+                   4    SITEID      Char      3              Study Site Identifier
+                   1    STUDYID     Char     12              Study Identifier
+                   3    SUBJID      Char      4              Subject Identifier for the Study
+                   9    TRT01A      Char     20              Actual Treatment for Period 01
+                  10    TRT01AN     Num       8              Actual Treatment for Period 01 (N)
+                   7    TRT01P      Char     20              Planned Treatment for Period 01
+                   8    TRT01PN     Num       8              Planned Treatment for Period 01 (N)
+                  13    TRTDUR      Num       8              Duration of Treatment (days)
+                  12    TRTEDT      Num       8    DATE9.    Date of Last Exposure to Treatment
+                  11    TRTSDT      Num       8    DATE9.    Date of First Exposure to Treatment
+                   2    USUBJID     Char     11              Unique Subject Identifier
+                  41    VISIT1DT    Num       8    DATE9.    Date of Visit 1
+                  44    VISNUMEN    Num       8              End of Trt Visit (Vis 12 or Early Term.)
+                  36    WEIGHTBL    Num       8              Baseline Weight (kg)
+
+                                                   The Jenner System               15:35 Monday, November 23, 2026     2
 
                                                    The FREQ Procedure
 
-                                                Table of ITTFL by TRT01A
-
  Intent-To-Treat Population Flag    Actual Treatment for Period 01    Frequency    Percent    Cumulative    Cumulative
                                                                                                Frequency       Percent
- -------------------------------------------------------------------------------------------------------------
+ ---------------------------------------------------------------------------------------------------------------------
  Y                                  Placebo                                  86     33.86            86        33.86
  Y                                  Xanomeline High Dose                     84     33.07           170        66.93
  Y                                  Xanomeline Low Dose                      84     33.07           254       100.00
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     3
+                                                   The Jenner System               15:35 Monday, November 23, 2026     3
 
                                                   The MEANS Procedure
 
@@ -87,12 +98,12 @@ Variables (in alphabetical order):
                                                      8885         4
                                                      --------------
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     4
+                                                   The Jenner System               15:35 Monday, November 23, 2026     4
 
 
 ---------------------------------------- Actual Treatment for Period 01 (N)=0 ----------------------------------------
                                                   The TTEST Procedure
-                                                     Variable:  ALT                            
+                                                     Variable:  ALT
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -107,7 +118,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                     85     61.97    <.0001
                                                   The TTEST Procedure
-                                                     Variable:  AST                            
+                                                     Variable:  AST
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -125,7 +136,7 @@ Variables (in alphabetical order):
 
 --------------------------------------- Actual Treatment for Period 01 (N)=54 ----------------------------------------
                                                   The TTEST Procedure
-                                                     Variable:  ALT                            
+                                                     Variable:  ALT
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -140,7 +151,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                     81     70.45    <.0001
                                                   The TTEST Procedure
-                                                     Variable:  AST                            
+                                                     Variable:  AST
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -158,7 +169,7 @@ Variables (in alphabetical order):
 
 --------------------------------------- Actual Treatment for Period 01 (N)=81 ----------------------------------------
                                                   The TTEST Procedure
-                                                     Variable:  ALT                            
+                                                     Variable:  ALT
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -173,7 +184,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                     83     62.53    <.0001
                                                   The TTEST Procedure
-                                                     Variable:  AST                            
+                                                     Variable:  AST
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -191,7 +202,7 @@ Variables (in alphabetical order):
 
 --------------------------------------- Actual Treatment for Period 01 (N)=100 ---------------------------------------
                                                   The TTEST Procedure
-                                                     Variable:  ALT                            
+                                                     Variable:  ALT
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -206,7 +217,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                    251    111.77    <.0001
                                                   The TTEST Procedure
-                                                     Variable:  AST                            
+                                                     Variable:  AST
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -221,7 +232,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                    251    177.52    <.0001
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     5
+                                                   The Jenner System               15:35 Monday, November 23, 2026     5
 
                         Actual Treatment for Period 01 (N)=0
 
@@ -953,6 +964,15 @@ Variables (in alphabetical order):
                                         19.300000        79  40.100000        13
 
 
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     1.19    100.00
+
+
                         Actual Treatment for Period 01 (N)=54
 
                                                 The UNIVARIATE Procedure
@@ -1013,6 +1033,15 @@ Variables (in alphabetical order):
                                        46.700000        58  101.200000         5
                                        47.200000        79  102.100000        18
                                        47.200000        16  106.100000        13
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     1.19    100.00
 
 
                         Actual Treatment for Period 01 (N)=54
@@ -1255,6 +1284,15 @@ Variables (in alphabetical order):
                                         15.000000        38  60.000000        27
 
 
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       2     2.38    100.00
+
+
                         Actual Treatment for Period 01 (N)=54
 
                                                 The UNIVARIATE Procedure
@@ -1313,6 +1351,15 @@ Variables (in alphabetical order):
                                          9.000000         9  33.000000        31
                                         10.000000        63  58.000000        11
                                         10.000000        45  70.000000        47
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       2     2.38    100.00
 
 
                         Actual Treatment for Period 01 (N)=81
@@ -2041,6 +2088,15 @@ Variables (in alphabetical order):
                                         17.700000        21  40.100000        40
 
 
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     0.39    100.00
+
+
                         Actual Treatment for Period 01 (N)=100
 
                                                 The UNIVARIATE Procedure
@@ -2099,6 +2155,15 @@ Variables (in alphabetical order):
                                        41.100000        71  102.100000        51
                                        41.700000       162  106.100000        40
                                        41.700000       114  108.000000       183
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     0.39    100.00
 
 
                         Actual Treatment for Period 01 (N)=100
@@ -2341,6 +2406,15 @@ Variables (in alphabetical order):
                                         13.000000       134  60.000000        79
 
 
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       2     0.79    100.00
+
+
                         Actual Treatment for Period 01 (N)=100
 
                                                 The UNIVARIATE Procedure
@@ -2400,7 +2474,16 @@ Variables (in alphabetical order):
                                         7.000000       168  69.000000       145
                                         7.000000        73  70.000000       139
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     6
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       2     0.79    100.00
+
+                                                   The Jenner System               15:35 Monday, November 23, 2026     6
 
                                                  The NPAR1WAY Procedure
                                       Wilcoxon Scores (Rank Sums) for Variable Age                                
@@ -2583,98 +2666,96 @@ Variables (in alphabetical order):
                                                DF                      3
                                                Pr > Chi-Square    0.4147
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     7
+                                                   The Jenner System               15:35 Monday, November 23, 2026     7
 
                                                    The FREQ Procedure
 
                                                  Table of trtn by sexc
 
-                                   trtn(Actual Treatment for Period 01 (N))     sexc
+                                        trtn(Actual Treatment for Period 01 (N))
+                                                  sexc
 
-                                   Frequency
-                                   Percent
-                                   Row Pct
-
-                                   trtn  |    Female |      Male |      Total
-                                   ------+-----------+-----------+-----------
-                                   0     |        53 |        33 |         86
-                                         |     10.43 |      6.50 |      16.93
-                                         |     61.63 |     38.37 |           
-                                   ------+-----------+-----------+-----------
-                                   54    |        50 |        34 |         84
-                                         |      9.84 |      6.69 |      16.54
-                                         |     59.52 |     40.48 |           
-                                   ------+-----------+-----------+-----------
-                                   81    |        40 |        44 |         84
-                                         |      7.87 |      8.66 |      16.54
-                                         |     47.62 |     52.38 |           
-                                   ------+-----------+-----------+-----------
-                                   100   |       143 |       111 |        254
-                                         |     28.15 |     21.85 |      50.00
-                                         |     56.30 |     43.70 |           
-                                   ------+-----------+-----------+-----------
-                                   Total |       286 |       222 |        508
-                                         |     56.30 |     43.70 |     100.00
+                                        Frequency|
+                                        Percent  |
+                                        Row Pct  |Female  |Male    |  Total
+                                        ---------+--------+--------+
+                                               0 |     53 |     33 |     86
+                                                 |  10.43 |   6.50 |  16.93
+                                                 |  61.63 |  38.37 |
+                                        ---------+--------+--------+
+                                              54 |     50 |     34 |     84
+                                                 |   9.84 |   6.69 |  16.54
+                                                 |  59.52 |  40.48 |
+                                        ---------+--------+--------+
+                                              81 |     40 |     44 |     84
+                                                 |   7.87 |   8.66 |  16.54
+                                                 |  47.62 |  52.38 |
+                                        ---------+--------+--------+
+                                             100 |    143 |    111 |    254
+                                                 |  28.15 |  21.85 |  50.00
+                                                 |  56.30 |  43.70 |
+                                        ---------+--------+--------+
+                                        Total         286      222      508
+                                                    56.30    43.70   100.00
 
 
                                                  Table of trtn by agec
 
-                                 trtn(Actual Treatment for Period 01 (N))     agec
+                                      trtn(Actual Treatment for Period 01 (N))
+                                                agec
 
-                                 Frequency
-                                 Percent
-                                 Row Pct
-
-                                 trtn  | 65-80 yrs |   <65 yrs |   >80 yrs |      Total
-                                 ------+-----------+-----------+-----------+-----------
-                                 0     |        42 |        14 |        30 |         86
-                                       |      8.27 |      2.76 |      5.91 |      16.93
-                                       |     48.84 |     16.28 |     34.88 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 54    |        47 |         8 |        29 |         84
-                                       |      9.25 |      1.57 |      5.71 |      16.54
-                                       |     55.95 |      9.52 |     34.52 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 81    |        55 |        11 |        18 |         84
-                                       |     10.83 |      2.17 |      3.54 |      16.54
-                                       |     65.48 |     13.10 |     21.43 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 100   |       144 |        33 |        77 |        254
-                                       |     28.35 |      6.50 |     15.16 |      50.00
-                                       |     56.69 |     12.99 |     30.31 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 Total |       288 |        66 |       154 |        508
-                                       |     56.69 |     12.99 |     30.31 |     100.00
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |65-80 yr|<65 yrs |>80 yrs |  Total
+                                               |s       |        |        |
+                                      ---------+--------+--------+--------+
+                                             0 |     42 |     14 |     30 |     86
+                                               |   8.27 |   2.76 |   5.91 |  16.93
+                                               |  48.84 |  16.28 |  34.88 |
+                                      ---------+--------+--------+--------+
+                                            54 |     47 |      8 |     29 |     84
+                                               |   9.25 |   1.57 |   5.71 |  16.54
+                                               |  55.95 |   9.52 |  34.52 |
+                                      ---------+--------+--------+--------+
+                                            81 |     55 |     11 |     18 |     84
+                                               |  10.83 |   2.17 |   3.54 |  16.54
+                                               |  65.48 |  13.10 |  21.43 |
+                                      ---------+--------+--------+--------+
+                                           100 |    144 |     33 |     77 |    254
+                                               |  28.35 |   6.50 |  15.16 |  50.00
+                                               |  56.69 |  12.99 |  30.31 |
+                                      ---------+--------+--------+--------+
+                                      Total         288       66      154      508
+                                                  56.69    12.99    30.31   100.00
 
 
                                                  Table of trtn by bmic
 
-                                 trtn(Actual Treatment for Period 01 (N))     bmic
+                                      trtn(Actual Treatment for Period 01 (N))
+                                                bmic
 
-                                 Frequency
-                                 Percent
-                                 Row Pct
-
-                                 trtn  |    25-<30 |       <25 |      >=30 |      Total
-                                 ------+-----------+-----------+-----------+-----------
-                                 0     |        21 |        59 |         6 |         86
-                                       |      4.15 |     11.66 |      1.19 |      17.00
-                                       |     24.42 |     68.60 |      6.98 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 54    |        27 |        46 |        10 |         83
-                                       |      5.34 |      9.09 |      1.98 |      16.40
-                                       |     32.53 |     55.42 |     12.05 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 81    |        28 |        44 |        12 |         84
-                                       |      5.53 |      8.70 |      2.37 |      16.60
-                                       |     33.33 |     52.38 |     14.29 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 100   |        76 |       149 |        28 |        253
-                                       |     15.02 |     29.45 |      5.53 |      50.00
-                                       |     30.04 |     58.89 |     11.07 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 Total |       152 |       298 |        56 |        506
-                                       |     30.04 |     58.89 |     11.07 |     100.00
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |25-<30  |<25     |>=30    |  Total
+                                      ---------+--------+--------+--------+
+                                             0 |     21 |     59 |      6 |     86
+                                               |   4.15 |  11.66 |   1.19 |  17.00
+                                               |  24.42 |  68.60 |   6.98 |
+                                      ---------+--------+--------+--------+
+                                            54 |     27 |     46 |     10 |     83
+                                               |   5.34 |   9.09 |   1.98 |  16.40
+                                               |  32.53 |  55.42 |  12.05 |
+                                      ---------+--------+--------+--------+
+                                            81 |     28 |     44 |     12 |     84
+                                               |   5.53 |   8.70 |   2.37 |  16.60
+                                               |  33.33 |  52.38 |  14.29 |
+                                      ---------+--------+--------+--------+
+                                           100 |     76 |    149 |     28 |    253
+                                               |  15.02 |  29.45 |   5.53 |  50.00
+                                               |  30.04 |  58.89 |  11.07 |
+                                      ---------+--------+--------+--------+
+                                      Total         152      298       56      506
+                                                  30.04    58.89    11.07   100.00
 
                                                  Frequency Missing = 2
 
@@ -2686,95 +2767,93 @@ Variables (in alphabetical order):
 
                                                  Table of trtn by racec
 
-              trtn(Actual Treatment for Period 01 (N))     racec
+                                 trtn(Actual Treatment for Period 01 (N))     racec
 
-              Frequency
-              Percent
-              Row Pct
-
-              trtn  |African descent |      Caucasian |       Hispanic |          Other |           Total
-              ------+----------------+----------------+----------------+----------------+----------------
-              0     |              8 |             75 |              3 |              0 |              86
-                    |           1.57 |          14.76 |           0.59 |           0.00 |           16.93
-                    |           9.30 |          87.21 |           3.49 |           0.00 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              54    |              6 |             72 |              6 |              0 |              84
-                    |           1.18 |          14.17 |           1.18 |           0.00 |           16.54
-                    |           7.14 |          85.71 |           7.14 |           0.00 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              81    |              9 |             71 |              3 |              1 |              84
-                    |           1.77 |          13.98 |           0.59 |           0.20 |           16.54
-                    |          10.71 |          84.52 |           3.57 |           1.19 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              100   |             23 |            218 |             12 |              1 |             254
-                    |           4.53 |          42.91 |           2.36 |           0.20 |           50.00
-                    |           9.06 |          85.83 |           4.72 |           0.39 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              Total |             46 |            436 |             24 |              2 |             508
-                    |           9.06 |          85.83 |           4.72 |           0.39 |          100.00
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |African |Caucasia|Hispanic|Other   |  Total
+                                          |descent |n       |        |        |
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      8 |     75 |      3 |      0 |     86
+                                          |   1.57 |  14.76 |   0.59 |   0.00 |  16.93
+                                          |   9.30 |  87.21 |   3.49 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                       54 |      6 |     72 |      6 |      0 |     84
+                                          |   1.18 |  14.17 |   1.18 |   0.00 |  16.54
+                                          |   7.14 |  85.71 |   7.14 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                       81 |      9 |     71 |      3 |      1 |     84
+                                          |   1.77 |  13.98 |   0.59 |   0.20 |  16.54
+                                          |  10.71 |  84.52 |   3.57 |   1.19 |
+                                 ---------+--------+--------+--------+--------+
+                                      100 |     23 |    218 |     12 |      1 |    254
+                                          |   4.53 |  42.91 |   2.36 |   0.20 |  50.00
+                                          |   9.06 |  85.83 |   4.72 |   0.39 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          46      436       24        2      508
+                                              9.06    85.83     4.72     0.39   100.00
 
 
                                                 Table of trtn by durdisc
 
-                                  trtn(Actual Treatment for Period 01 (N))     durdisc
+                                        trtn(Actual Treatment for Period 01 (N))
+                                                  durdisc
 
-                                  Frequency
-                                  Percent
-                                  Row Pct
+                                        Frequency|
+                                        Percent  |
+                                        Row Pct  |<12 mont|>=12 mon|  Total
+                                                 |hs      |ths     |
+                                        ---------+--------+--------+
+                                               0 |      5 |     81 |     86
+                                                 |   0.98 |  15.94 |  16.93
+                                                 |   5.81 |  94.19 |
+                                        ---------+--------+--------+
+                                              54 |      3 |     81 |     84
+                                                 |   0.59 |  15.94 |  16.54
+                                                 |   3.57 |  96.43 |
+                                        ---------+--------+--------+
+                                              81 |      4 |     80 |     84
+                                                 |   0.79 |  15.75 |  16.54
+                                                 |   4.76 |  95.24 |
+                                        ---------+--------+--------+
+                                             100 |     12 |    242 |    254
+                                                 |   2.36 |  47.64 |  50.00
+                                                 |   4.72 |  95.28 |
+                                        ---------+--------+--------+
+                                        Total          24      484      508
+                                                     4.72    95.28   100.00
 
-                                  trtn  | <12 months |>=12 months |       Total
-                                  ------+------------+------------+------------
-                                  0     |          5 |         81 |          86
-                                        |       0.98 |      15.94 |       16.93
-                                        |       5.81 |      94.19 |            
-                                  ------+------------+------------+------------
-                                  54    |          3 |         81 |          84
-                                        |       0.59 |      15.94 |       16.54
-                                        |       3.57 |      96.43 |            
-                                  ------+------------+------------+------------
-                                  81    |          4 |         80 |          84
-                                        |       0.79 |      15.75 |       16.54
-                                        |       4.76 |      95.24 |            
-                                  ------+------------+------------+------------
-                                  100   |         12 |        242 |         254
-                                        |       2.36 |      47.64 |       50.00
-                                        |       4.72 |      95.28 |            
-                                  ------+------------+------------+------------
-                                  Total |         24 |        484 |         508
-                                        |       4.72 |      95.28 |      100.00
-
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     8
+                                                   The Jenner System               15:35 Monday, November 23, 2026     8
 
                                                    The FREQ Procedure
 
                                                  Table of trtn by sexc
 
-                                   trtn(Actual Treatment for Period 01 (N))     sexc
+                                        trtn(Actual Treatment for Period 01 (N))
+                                                  sexc
 
-                                   Frequency
-                                   Percent
-                                   Row Pct
-                                   Col Pct
-
-                                   trtn  |    Female |      Male |      Total
-                                   ------+-----------+-----------+-----------
-                                   0     |        53 |        33 |         86
-                                         |     20.87 |     12.99 |      33.86
-                                         |     61.63 |     38.37 |           
-                                         |     37.06 |     29.73 |           
-                                   ------+-----------+-----------+-----------
-                                   54    |        50 |        34 |         84
-                                         |     19.69 |     13.39 |      33.07
-                                         |     59.52 |     40.48 |           
-                                         |     34.97 |     30.63 |           
-                                   ------+-----------+-----------+-----------
-                                   81    |        40 |        44 |         84
-                                         |     15.75 |     17.32 |      33.07
-                                         |     47.62 |     52.38 |           
-                                         |     27.97 |     39.64 |           
-                                   ------+-----------+-----------+-----------
-                                   Total |       143 |       111 |        254
-                                         |     56.30 |     43.70 |     100.00
+                                        Frequency|
+                                        Percent  |
+                                        Row Pct  |
+                                        Col Pct  |Female  |Male    |  Total
+                                        ---------+--------+--------+
+                                               0 |     53 |     33 |     86
+                                                 |  20.87 |  12.99 |  33.86
+                                                 |  61.63 |  38.37 |
+                                                 |  37.06 |  29.73 |
+                                        ---------+--------+--------+
+                                              54 |     50 |     34 |     84
+                                                 |  19.69 |  13.39 |  33.07
+                                                 |  59.52 |  40.48 |
+                                                 |  34.97 |  30.63 |
+                                        ---------+--------+--------+
+                                              81 |     40 |     44 |     84
+                                                 |  15.75 |  17.32 |  33.07
+                                                 |  47.62 |  52.38 |
+                                                 |  27.97 |  39.64 |
+                                        ---------+--------+--------+
+                                        Total         143      111      254
+                                                    56.30    43.70   100.00
 
                                           Statistics for Table of trtn by sexc
 
@@ -2790,32 +2869,32 @@ Variables (in alphabetical order):
 
                                                  Table of trtn by agec
 
-                                 trtn(Actual Treatment for Period 01 (N))     agec
+                                      trtn(Actual Treatment for Period 01 (N))
+                                                agec
 
-                                 Frequency
-                                 Percent
-                                 Row Pct
-                                 Col Pct
-
-                                 trtn  | 65-80 yrs |   <65 yrs |   >80 yrs |      Total
-                                 ------+-----------+-----------+-----------+-----------
-                                 0     |        42 |        14 |        30 |         86
-                                       |     16.54 |      5.51 |     11.81 |      33.86
-                                       |     48.84 |     16.28 |     34.88 |           
-                                       |     29.17 |     42.42 |     38.96 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 54    |        47 |         8 |        29 |         84
-                                       |     18.50 |      3.15 |     11.42 |      33.07
-                                       |     55.95 |      9.52 |     34.52 |           
-                                       |     32.64 |     24.24 |     37.66 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 81    |        55 |        11 |        18 |         84
-                                       |     21.65 |      4.33 |      7.09 |      33.07
-                                       |     65.48 |     13.10 |     21.43 |           
-                                       |     38.19 |     33.33 |     23.38 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 Total |       144 |        33 |        77 |        254
-                                       |     56.69 |     12.99 |     30.31 |     100.00
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |65-80 yr|<65 yrs |>80 yrs |  Total
+                                               |s       |        |        |
+                                      ---------+--------+--------+--------+
+                                             0 |     42 |     14 |     30 |     86
+                                               |  16.54 |   5.51 |  11.81 |  33.86
+                                               |  48.84 |  16.28 |  34.88 |
+                                               |  29.17 |  42.42 |  38.96 |
+                                      ---------+--------+--------+--------+
+                                            54 |     47 |      8 |     29 |     84
+                                               |  18.50 |   3.15 |  11.42 |  33.07
+                                               |  55.95 |   9.52 |  34.52 |
+                                               |  32.64 |  24.24 |  37.66 |
+                                      ---------+--------+--------+--------+
+                                            81 |     55 |     11 |     18 |     84
+                                               |  21.65 |   4.33 |   7.09 |  33.07
+                                               |  65.48 |  13.10 |  21.43 |
+                                               |  38.19 |  33.33 |  23.38 |
+                                      ---------+--------+--------+--------+
+                                      Total         144       33       77      254
+                                                  56.69    12.99    30.31   100.00
 
                                           Statistics for Table of trtn by agec
 
@@ -2831,32 +2910,31 @@ Variables (in alphabetical order):
 
                                                  Table of trtn by bmic
 
-                                 trtn(Actual Treatment for Period 01 (N))     bmic
+                                      trtn(Actual Treatment for Period 01 (N))
+                                                bmic
 
-                                 Frequency
-                                 Percent
-                                 Row Pct
-                                 Col Pct
-
-                                 trtn  |    25-<30 |       <25 |      >=30 |      Total
-                                 ------+-----------+-----------+-----------+-----------
-                                 0     |        21 |        59 |         6 |         86
-                                       |      8.30 |     23.32 |      2.37 |      33.99
-                                       |     24.42 |     68.60 |      6.98 |           
-                                       |     27.63 |     39.60 |     21.43 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 54    |        27 |        46 |        10 |         83
-                                       |     10.67 |     18.18 |      3.95 |      32.81
-                                       |     32.53 |     55.42 |     12.05 |           
-                                       |     35.53 |     30.87 |     35.71 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 81    |        28 |        44 |        12 |         84
-                                       |     11.07 |     17.39 |      4.74 |      33.20
-                                       |     33.33 |     52.38 |     14.29 |           
-                                       |     36.84 |     29.53 |     42.86 |           
-                                 ------+-----------+-----------+-----------+-----------
-                                 Total |        76 |       149 |        28 |        253
-                                       |     30.04 |     58.89 |     11.07 |     100.00
+                                      Frequency|
+                                      Percent  |
+                                      Row Pct  |
+                                      Col Pct  |25-<30  |<25     |>=30    |  Total
+                                      ---------+--------+--------+--------+
+                                             0 |     21 |     59 |      6 |     86
+                                               |   8.30 |  23.32 |   2.37 |  33.99
+                                               |  24.42 |  68.60 |   6.98 |
+                                               |  27.63 |  39.60 |  21.43 |
+                                      ---------+--------+--------+--------+
+                                            54 |     27 |     46 |     10 |     83
+                                               |  10.67 |  18.18 |   3.95 |  32.81
+                                               |  32.53 |  55.42 |  12.05 |
+                                               |  35.53 |  30.87 |  35.71 |
+                                      ---------+--------+--------+--------+
+                                            81 |     28 |     44 |     12 |     84
+                                               |  11.07 |  17.39 |   4.74 |  33.20
+                                               |  33.33 |  52.38 |  14.29 |
+                                               |  36.84 |  29.53 |  42.86 |
+                                      ---------+--------+--------+--------+
+                                      Total          76      149       28      253
+                                                  30.04    58.89    11.07   100.00
 
                                                  Frequency Missing = 1
 
@@ -2874,32 +2952,31 @@ Variables (in alphabetical order):
 
                                                  Table of trtn by racec
 
-              trtn(Actual Treatment for Period 01 (N))     racec
+                                 trtn(Actual Treatment for Period 01 (N))     racec
 
-              Frequency
-              Percent
-              Row Pct
-              Col Pct
-
-              trtn  |African descent |      Caucasian |       Hispanic |          Other |           Total
-              ------+----------------+----------------+----------------+----------------+----------------
-              0     |              8 |             75 |              3 |              0 |              86
-                    |           3.15 |          29.53 |           1.18 |           0.00 |           33.86
-                    |           9.30 |          87.21 |           3.49 |           0.00 |                
-                    |          34.78 |          34.40 |          25.00 |           0.00 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              54    |              6 |             72 |              6 |              0 |              84
-                    |           2.36 |          28.35 |           2.36 |           0.00 |           33.07
-                    |           7.14 |          85.71 |           7.14 |           0.00 |                
-                    |          26.09 |          33.03 |          50.00 |           0.00 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              81    |              9 |             71 |              3 |              1 |              84
-                    |           3.54 |          27.95 |           1.18 |           0.39 |           33.07
-                    |          10.71 |          84.52 |           3.57 |           1.19 |                
-                    |          39.13 |          32.57 |          25.00 |         100.00 |                
-              ------+----------------+----------------+----------------+----------------+----------------
-              Total |             23 |            218 |             12 |              1 |             254
-                    |           9.06 |          85.83 |           4.72 |           0.39 |          100.00
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |African |Caucasia|Hispanic|Other   |  Total
+                                          |descent |n       |        |        |
+                                 ---------+--------+--------+--------+--------+
+                                        0 |      8 |     75 |      3 |      0 |     86
+                                          |   3.15 |  29.53 |   1.18 |   0.00 |  33.86
+                                          |   9.30 |  87.21 |   3.49 |   0.00 |
+                                          |  34.78 |  34.40 |  25.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                       54 |      6 |     72 |      6 |      0 |     84
+                                          |   2.36 |  28.35 |   2.36 |   0.00 |  33.07
+                                          |   7.14 |  85.71 |   7.14 |   0.00 |
+                                          |  26.09 |  33.03 |  50.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                       81 |      9 |     71 |      3 |      1 |     84
+                                          |   3.54 |  27.95 |   1.18 |   0.39 |  33.07
+                                          |  10.71 |  84.52 |   3.57 |   1.19 |
+                                          |  39.13 |  32.57 |  25.00 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          23      218       12        1      254
+                                              9.06    85.83     4.72     0.39   100.00
 
                                          Statistics for Table of trtn by racec
 
@@ -2917,32 +2994,32 @@ Variables (in alphabetical order):
 
                                                 Table of trtn by durdisc
 
-                                  trtn(Actual Treatment for Period 01 (N))     durdisc
+                                        trtn(Actual Treatment for Period 01 (N))
+                                                  durdisc
 
-                                  Frequency
-                                  Percent
-                                  Row Pct
-                                  Col Pct
-
-                                  trtn  | <12 months |>=12 months |       Total
-                                  ------+------------+------------+------------
-                                  0     |          5 |         81 |          86
-                                        |       1.97 |      31.89 |       33.86
-                                        |       5.81 |      94.19 |            
-                                        |      41.67 |      33.47 |            
-                                  ------+------------+------------+------------
-                                  54    |          3 |         81 |          84
-                                        |       1.18 |      31.89 |       33.07
-                                        |       3.57 |      96.43 |            
-                                        |      25.00 |      33.47 |            
-                                  ------+------------+------------+------------
-                                  81    |          4 |         80 |          84
-                                        |       1.57 |      31.50 |       33.07
-                                        |       4.76 |      95.24 |            
-                                        |      33.33 |      33.06 |            
-                                  ------+------------+------------+------------
-                                  Total |         12 |        242 |         254
-                                        |       4.72 |      95.28 |      100.00
+                                        Frequency|
+                                        Percent  |
+                                        Row Pct  |
+                                        Col Pct  |<12 mont|>=12 mon|  Total
+                                                 |hs      |ths     |
+                                        ---------+--------+--------+
+                                               0 |      5 |     81 |     86
+                                                 |   1.97 |  31.89 |  33.86
+                                                 |   5.81 |  94.19 |
+                                                 |  41.67 |  33.47 |
+                                        ---------+--------+--------+
+                                              54 |      3 |     81 |     84
+                                                 |   1.18 |  31.89 |  33.07
+                                                 |   3.57 |  96.43 |
+                                                 |  25.00 |  33.47 |
+                                        ---------+--------+--------+
+                                              81 |      4 |     80 |     84
+                                                 |   1.57 |  31.50 |  33.07
+                                                 |   4.76 |  95.24 |
+                                                 |  33.33 |  33.06 |
+                                        ---------+--------+--------+
+                                        Total          12      242      254
+                                                     4.72    95.28   100.00
 
                                         Statistics for Table of trtn by durdisc
 
@@ -2957,10 +3034,10 @@ Variables (in alphabetical order):
 
             WARNING: 50% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026     9
+                                                   The Jenner System               15:35 Monday, November 23, 2026     9
 
                                                   The TTEST Procedure
-                                                     Variable:  ALT                            
+                                                     Variable:  ALT
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -2975,7 +3052,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                    503    158.22    <.0001
                                                   The TTEST Procedure
-                                                     Variable:  AST                            
+                                                     Variable:  AST
 
                                 N  Geometric Mean  Coefficient of Variation   Minimum   Maximum
                          --------  --------------  ------------------------  --------  --------
@@ -2990,7 +3067,7 @@ Variables (in alphabetical order):
                                               --------  --------  --------
                                                    503    251.30    <.0001
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026    10
+                                                   The Jenner System               15:35 Monday, November 23, 2026    10
 
                         Actual Treatment for Period 01 (N)=0
 
@@ -3600,6 +3677,15 @@ Variables (in alphabetical order):
                                         19.300000        79  40.100000        13
 
 
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     1.19    100.00
+
+
                         Actual Treatment for Period 01 (N)=54
 
                                                 The UNIVARIATE Procedure
@@ -3660,6 +3746,15 @@ Variables (in alphabetical order):
                                        46.700000        58  101.200000         5
                                        47.200000        79  102.100000        18
                                        47.200000        16  106.100000        13
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     1.19    100.00
 
 
                         Actual Treatment for Period 01 (N)=54
@@ -4446,6 +4541,15 @@ Variables (in alphabetical order):
                                         17.700000        21  40.100000        40
 
 
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     0.39    100.00
+
+
                         Actual Treatment for Period 01 (N)=100
 
                                                 The UNIVARIATE Procedure
@@ -4504,6 +4608,15 @@ Variables (in alphabetical order):
                                        41.100000        71  102.100000        51
                                        41.700000       162  106.100000        40
                                        41.700000       114  108.000000       183
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     0.39    100.00
 
 
                         Actual Treatment for Period 01 (N)=100
@@ -4685,7 +4798,7 @@ Variables (in alphabetical order):
                                         6.000000       189  22.000000         8
                                         6.000000       180  24.000000        30
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026    11
+                                                   The Jenner System               15:35 Monday, November 23, 2026    11
 
 
                      --------------------------------- _NAME_=AGE ---------------------------------
@@ -4849,7 +4962,7 @@ Variables (in alphabetical order):
                                    R-Square: 0.0453  Root MSE: 13.8627  Mean: 66.6478
 
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026    12
+                                                   The Jenner System               15:35 Monday, November 23, 2026    12
 
 
 ----------------------------------------------------- _NAME_=AGE -----------------------------------------------------
@@ -5082,7 +5195,7 @@ Variables (in alphabetical order):
                             --------  --------  -----------  -----------  --------  --------
                             trtn             2  2280.090470  1140.045235      5.93    0.0030
 
-                                                   The Jenner System              18:42 Tuesday, November 17, 2026    13
+                                                   The Jenner System               15:35 Monday, November 23, 2026    13
 
                                                    The FREQ Procedure
 
