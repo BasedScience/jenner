@@ -178,7 +178,7 @@ proc freq data=der.demog;
 run;
 
 data der.catstats;
-  format statyp $50. stat $100.;
+  format varname statyp $50. stat $100.;
   set der.freqs ;
   varname=substr(table,14);
   if _type_='11' then do;

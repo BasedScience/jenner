@@ -75,12 +75,12 @@ data table1;
 run;
 
 proc sort data=table1;
-  by posn label;
+  by label posn;
 run;
 
 data der.table1;
   set table1;
-  by posn label;
+  by label;
   if not first.label then pval='';
 run;
 
